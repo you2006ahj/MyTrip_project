@@ -1,11 +1,50 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="../css/styleTrip.css">
+    <title>Trip page</title>
 </head>
 <body>
-    
+
+    <h1>Créer un voyage</h1>
+
+    <form id="form-trip">
+
+        <div>
+            <label for="origine">Origine :</label>
+            <input type="text" id="origine" name="origine" required>
+        </div>
+
+        <div>
+            <label for="destination">Destination :</label>
+            <input type="text" id="destination" name="destination" required>
+        </div>
+
+        <div>
+            <label for="ddp">Date de départ :</label>
+            <input type="date" id="ddp" name="date_depart" required>
+        </div>
+
+        <div>
+            <label for="duree">Durée (jours) :</label>
+            <input type="number" id="duree" name="duree" min="1" required>
+        </div>
+
+        <div>
+            <label for="budget">Budget :</label>
+            <input type="number" id="budget" name="budget" min="0" step="0.01" required>
+        </div>
+
+        <button type="submit" id="boutton_confirmer">
+            Confirmer
+        </button>
+
+    </form>
+
+    <script src="../js/scriptTrip.js"></script>
+
 </body>
 </html>
