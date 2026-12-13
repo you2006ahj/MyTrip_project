@@ -1,0 +1,108 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    padding: 20px;
+}
+
+/* La carte principale */
+.login-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px 35px;
+    border-radius: 20px;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65),
+                        rgba(0, 0, 0, 0.75)),
+        url("../images/login.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    color: white;
+}
+
+.login-card h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+/* Les champs */
+.login-card div {
+    margin-bottom: 22px;
+}
+
+.login-card label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: 600;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    background: rgba(255,255,255,0.92);
+    transition: 0.3s;
+}
+
+.login-card input:focus {
+    border-color: #4da3ff;
+    box-shadow: 0 0 8px #4da3ff;
+}
+
+/* Bouton */
+.login-card button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #2878d0;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-card button:hover {
+    background: #1559a5;
+    transform: translateY(-2px);
+}
+
+/* Lien inscription */
+.login-card a {
+    display: block;
+    text-align: center;
+    margin-top: 22px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-card a:hover {
+    color: #69b4ff;
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 30px 22px;
+    }
+}

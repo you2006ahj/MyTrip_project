@@ -1,0 +1,91 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #1d4350, #a43931);
+}
+
+/* Carte de création de voyage */
+.trip-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    border-radius: 20px;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65),
+                        rgba(0, 0, 0, 0.78)),
+        url("../images/trip.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    color: white;
+}
+
+.trip-card h1 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.trip-card div {
+    margin-bottom: 17px;
+}
+
+.trip-card label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.trip-card input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 10px;
+    background: rgba(255,255,255,0.92);
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.trip-card input:focus {
+    border-color: #ffad42;
+    box-shadow: 0 0 8px #ffad42;
+}
+
+.trip-card button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #e67e22;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.trip-card button:hover {
+    background: #c45e0b;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+    .trip-card {
+        padding: 28px 22px;
+    }
+}
