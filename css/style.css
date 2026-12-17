@@ -1,0 +1,227 @@
+
+/* GENERAL */
+
+body {
+    margin: 30px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #134e5e, #243b55);
+    color: #263445;
+}
+
+
+/* TOP SECTION */
+
+.top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 15px 0;
+}
+
+.platformname {
+    margin: 0;
+    font-size: 36px;
+    color: #71b280;
+    font-weight: 700;
+}
+
+.login {
+    padding: 12px 20px;
+    cursor: pointer;
+    position: absolute;
+    right: 0;
+
+    background-color: white;
+    color: #2463a6;
+    border: 1px solid #2463a6;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.login:hover {
+    background-color: #2463a6;
+    color: white;
+}
+
+
+/* NAVIGATION BUTTONS */
+
+.navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    margin: 35px 0;
+}
+
+.newtripplan,
+.registeredplans {
+    padding: 14px 30px;
+    cursor: pointer;
+
+    background-color: #2463a6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.newtripplan:hover,
+.registeredplans:hover {
+    background-color: #174b83;
+    transform: translateY(-2px);
+}
+
+
+/* CITIES SECTION */
+
+.cities {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.city {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+
+    padding: 0;
+    border: none;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+
+    transform: scale(1);
+    transition: transform 0.3s ease;
+}
+
+.city:hover {
+    transform: scale(1.03);
+}
+
+.city img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.city p {
+    margin: 0;
+    padding: 16px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+    text-align: left;
+}
+
+
+
+/* EXPERIENCE TITLE */
+
+.experience {
+    text-align: center;
+    margin: 55px 0 35px;
+}
+
+.experience h2 {
+    font-size: 27px;
+    color: #71b280;
+}
+
+
+/* ADVANTAGES SECTION */
+
+.advantages {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 25px;
+}
+
+.advantage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    flex: 1;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.advantage:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.advantage img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.advantage p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #243b55;
+}
+
+
+/* BUTTON FOCUS */
+
+button:focus-visible {
+    outline: 3px solid #82b5ed;
+    outline-offset: 3px;
+}
+
+.advantage-icon {
+    width: 100%;
+    height: 180px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 55px;
+    border-radius: 8px;
+}
+
+#hotels {
+    background-color: #e3efff;
+}
+
+#transport {
+    background-color: #e0f3f1;
+}
+
+#restaurants {
+    background-color: #fff0df;
+}
+
+#tourism {
+    background-color: #f0e9ff;
+}
