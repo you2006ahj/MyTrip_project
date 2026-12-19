@@ -4,7 +4,20 @@
 body {
     margin: 30px;
     font-family: 'Segoe UI', Arial, sans-serif;
-    background: linear-gradient(135deg, #141e30, #134e5e, #243b55);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(20, 30, 48, 0.88),
+            rgba(19, 78, 94, 0.82),
+            rgba(36, 59, 85, 0.88)
+        ),
+        url('/images/city.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
     color: #263445;
 }
 
